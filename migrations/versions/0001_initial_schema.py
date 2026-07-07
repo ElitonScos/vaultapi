@@ -1,4 +1,4 @@
-"""initial schema — users e items
+"""initial schema - users e items
 
 Revision ID: 0001
 Revises:

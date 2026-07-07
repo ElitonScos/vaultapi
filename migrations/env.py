@@ -5,7 +5,7 @@ from alembic import context
 from sqlalchemy import engine_from_config, pool
 
 from src.database import Base
-from src.models import Item, User  # noqa: F401 — registra os modelos no metadata
+from src.models import Item, User  # noqa: F401 - registra os modelos no metadata
 
 config = context.config
 

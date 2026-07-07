@@ -7,7 +7,7 @@ from sqlalchemy.pool import StaticPool
 from src.database import Base, get_db
 from src.main import app
 
-# Banco em memória para testes — não afeta o banco real
+# Banco em memória para testes - não afeta o banco real
 SQLALCHEMY_TEST_URL = "sqlite:///:memory:"
 
 engine = create_engine(

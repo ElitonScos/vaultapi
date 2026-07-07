@@ -2,7 +2,7 @@
 
 Secure REST backend with JWT authentication, role-based access control, and PostgreSQL.
 
-Built with FastAPI, SQLAlchemy, Alembic and Docker — designed to serve as a reliable foundation for any application that requires user management and protected resources.
+Built with FastAPI, SQLAlchemy, Alembic and Docker - designed to serve as a reliable foundation for any application that requires user management and protected resources.
 
 ---
 
